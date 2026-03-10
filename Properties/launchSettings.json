@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "07-Terrain": {
+      "commandName": "Project",
+      "commandLineArgs": "-w 1920 -h 1080 -g 21 -s 0.25 -t HeightMaps\\02.png",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}
